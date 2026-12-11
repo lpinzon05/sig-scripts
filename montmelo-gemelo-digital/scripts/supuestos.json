@@ -1,0 +1,125 @@
+{
+  "_nota": "Supuestos editables. Solo asistentes_domingo y la ubicación de estaciones están comprobados; el resto son hipótesis a contrastar.",
+  "asistentes_domingo": 125902,
+  "altura_min_grada_m": 2,
+  "m2_por_asiento": 0.5,
+  "paso_zonas_pie_m": 100,
+  "velocidad_pie_ms": 1.0,
+  "m2_por_plaza": 25,
+  "ocupantes_por_coche": 2.5,
+  "aparcamientos_excluidos": [
+    "Paddock del Circuit",
+    "Socis",
+    "Aparcament clients"
+  ],
+  "destinos": {
+    "Estación Rodalies Montmeló": {
+      "lonlat": [
+        2.2453803,
+        41.5497166
+      ],
+      "modo": "tren_a_pie"
+    },
+    "Estación Rodalies Parets del Vallès": {
+      "lonlat": [
+        2.2259135,
+        41.5560432
+      ],
+      "modo": "tren_parets"
+    },
+    "Lanzadera puerta 7": {
+      "xy": [
+        437775,
+        4602230
+      ],
+      "modo": "lanzadera"
+    },
+    "Lanzadera parada Camí Fondo (P.I. Circuit)": {
+      "lonlat": [
+        2.2575971,
+        41.5614102
+      ],
+      "modo": "lanzadera"
+    }
+  },
+  "capacidad_personas_hora": {
+    "rodalies_montmelo": 6000,
+    "lanzaderas": 4800,
+    "salida_vehiculos_vh": 3000,
+    "autocares": 4000
+  },
+  "escenarios": {
+    "A · 20 % tren": {
+      "tren": 0.2,
+      "lanzadera": 0.1,
+      "coche": 0.6,
+      "autocar": 0.1
+    },
+    "B · 30 % tren": {
+      "tren": 0.3,
+      "lanzadera": 0.1,
+      "coche": 0.5,
+      "autocar": 0.1
+    },
+    "C · 40 % tren": {
+      "tren": 0.4,
+      "lanzadera": 0.1,
+      "coche": 0.4,
+      "autocar": 0.1
+    }
+  },
+  "escenario_mapa": "B · 30 % tren",
+  "puertas": {
+    "_fuente": "Plano oficial del circuito (Info GP F1 2022) georreferenciado con una afín sobre 7 curvas (error ~20 m; validada: Porta 3 a 15 m, Porta 4 a 46 m, Rotonda Est a 53 m). Si hay una puerta de OSM a <60 m se usa esa.",
+    "Puerta 1": {
+      "xy": [
+        438085,
+        4602774
+      ],
+      "precision": "aproximada (±60 m)"
+    },
+    "Puerta 2": {
+      "xy": [
+        438612,
+        4602868
+      ],
+      "precision": "OSM 13121056003"
+    },
+    "Puerta 3": {
+      "xy": [
+        438586,
+        4602344
+      ],
+      "precision": "OSM 12887031796 (Porta 3)"
+    },
+    "Puerta 4": {
+      "xy": [
+        438307,
+        4601900
+      ],
+      "precision": "OSM 2869391722 (Porta 4)"
+    },
+    "Puerta 5": {
+      "xy": [
+        438173,
+        4601838
+      ],
+      "precision": "OSM 9767517360"
+    },
+    "Puerta 6": {
+      "xy": [
+        437652,
+        4601574
+      ],
+      "precision": "OSM 13121059233"
+    },
+    "Puerta 7": {
+      "xy": [
+        437775,
+        4602230
+      ],
+      "precision": "aproximada (±60 m)"
+    }
+  },
+  "_nota_v2": "v2 (11-dic-2026): salida obligatoria por una de las 7 puertas públicas. Lanzaderas: parada Camí Fondo (OSM) y puerta 7 (plan de movilidad 2025)."
+}

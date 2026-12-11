@@ -1,0 +1,16 @@
+# Datos: no se publican en bruto
+datos/
+resultados/
+*.gpkg
+*.tif
+*.laz
+*.las
+*.shp
+*.dbf
+*.shx
+*.prj
+*.qgz
+*.aprx
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
