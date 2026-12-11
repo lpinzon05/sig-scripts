@@ -6,12 +6,14 @@ Portfolio: **https://lpinzon05.github.io/**
 
 | Proyecto | Pregunta | Herramientas |
 |---|---|---|
+| [Parque de Bomberos Oeste](bomberos-parque-oeste/) | ¿Llegan a tiempo los bomberos al oeste del río y alcanza la autoescala la última planta? | PyQGIS, PDAL, LiDAR PNOA, análisis de redes |
+| [Refugios climáticos](refugios-climaticos/) | ¿Cuántos mayores llegan a pie a un refugio en 10 minutos, hora a hora y con la sombra real? | PyQGIS, GDAL, sombras con LiDAR, Huff |
 | [Gemelo digital de Montmeló](montmelo-gemelo-digital/) | ¿Cuánto se tarda en vaciar el circuito el día de carrera? Sol, visibilidad y ruido en las gradas. | GeoPandas, rasterio, networkx, pvlib, LiDAR ICGC, OpenF1 |
 
 ## Criterios
 
 - **Sin datos en bruto**: el repositorio solo contiene código e imágenes de resultados. Las fuentes (todas abiertas) se citan en cada proyecto.
-- **Rutas por argumento**: ningún script depende de carpetas de mi ordenador; cada uno indica su uso en la cabecera.
+- **Rutas configurables**: las carpetas de trabajo se pasan por argumento o con la variable de entorno `SIG_RAIZ`; cada script indica su uso en la cabecera.
 - **Supuestos separados del código** cuando el modelo depende de hipótesis (por ejemplo `supuestos.json` en Montmeló).
 
 ## Instalación
