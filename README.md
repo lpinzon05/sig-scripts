@@ -8,6 +8,7 @@ Portfolio: **https://lpinzon05.github.io/**
 |---|---|---|
 | [Parque de Bomberos Oeste](bomberos-parque-oeste/) | ¿Llegan a tiempo los bomberos al oeste del río y alcanza la autoescala la última planta? | PyQGIS, PDAL, LiDAR PNOA, análisis de redes |
 | [Refugios climáticos](refugios-climaticos/) | ¿Cuántos mayores llegan a pie a un refugio en 10 minutos, hora a hora y con la sombra real? | PyQGIS, GDAL, sombras con LiDAR, Huff |
+| [Desfibriladores que vuelan](drones-desfibrilador/) | ¿Puede una red de drones llevar el desfibrilador a cualquier punto de Sevilla en menos de 4 minutos? | GeoPandas, scipy, Dijkstra, máxima cobertura, ENAIRE, PyQGIS |
 | [Gemelo digital de Montmeló](montmelo-gemelo-digital/) | ¿Cuánto se tarda en vaciar el circuito el día de carrera? Sol, visibilidad y ruido en las gradas. | GeoPandas, rasterio, networkx, pvlib, LiDAR ICGC, OpenF1 |
 
 ## Criterios
